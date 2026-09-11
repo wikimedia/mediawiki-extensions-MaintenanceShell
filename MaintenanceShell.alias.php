@@ -28,12 +28,17 @@ $specialPageAliases['mk'] = array(
 	'MaintenanceShell' => array( 'ЛушпаЗаОдржување' ),
 );
 
-/** Simplified Chinese (中文（简体）‎) */
+/** Chinese (中文) */
+$specialPageAliases['zh'] = array(
+	'MaintenanceShell' => array( 'MaintenanceShell' ),
+);
+
+/** Simplified Chinese (中文（简体）) */
 $specialPageAliases['zh-hans'] = array(
 	'MaintenanceShell' => array( '维护Shell' ),
 );
 
-/** Traditional Chinese (中文（繁體）‎) */
+/** Traditional Chinese (中文（繁體）) */
 $specialPageAliases['zh-hant'] = array(
-	'MaintenanceShell' => array( '維護Shell' ),
+	'MaintenanceShell' => array( '維護殼層', '維護Shell' ),
 );
