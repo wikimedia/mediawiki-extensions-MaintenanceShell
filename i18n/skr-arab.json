@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"maintenanceshell": "دیکھ بھال شیل",
+	"maintenanceshell-desc": "دیکھ بھال سکرپٹاں کیتے وکی انٹرفیس",
+	"right-maintenanceshell": "دیکھ بھال دے اسکرپٹ چلاوو",
+	"action-maintenanceshell": "مینٹیننس شیل چلاؤ",
+	"maintenanceshell-legend": "دیکھ بھال شیل",
+	"maintenanceshell-text": "<strong>خبردار:</strong> اے سکرپٹ احتیاط نال ورتو۔ اے صرف ڈویلپراں کیتے ہن۔\n* [https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Maintenance_scripts Manual:Maintenance scripts]\n* [https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:MaintenanceShell Extension:MaintenanceShell]",
+	"maintenanceshell-return": "[[{{#special:maintenanceshell}}]] تے واپس ونڄو۔",
+	"maintenanceshell-error-scriptname": "سکرپٹ کائنی لبھی",
+	"maintenanceshell-error-rawsubmit": "حفاظت وجوہات دی وجہ توں، ایں صفحے کوں JavaScript چالو ہووݨ دی لوڑ ہے۔",
+	"maintenanceshell-available": "دستیاب دیکھ بھال سکرپٹاں:",
+	"maintenanceshell-field-scriptname": "سکرپٹ ناں:",
+	"maintenanceshell-field-args": "کمانڈ لائن اختیارات:",
+	"maintenanceshell-field-submit": "سکرپٹ چلاوو"
+}
